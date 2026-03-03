@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Duotone Filters
 
-## Getting Started
+Upload an image and apply stunning duotone filters in real time. Choose from a gallery of presets, adjust intensity, and download the result — all in the browser.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+## Features
+
+- **Drag & drop image upload** — or click to browse
+- **12 pre-designed duotone filters** — Midnight Gold, Cyberpunk, Ocean Breeze, and more
+- **Real-time preview** — see filter changes instantly on the canvas
+- **Intensity slider** — blend between the original and the filtered image
+- **One-click download** — save the result as a PNG
+- **Responsive design** — works on desktop and mobile
+- **Dark mode support** — respects system preference
+
+## Requirements
+
+- [Node.js](https://nodejs.org/) **18.18** or later
+- npm (ships with Node.js)
+
+## Quick Start
 
 ```bash
+# 1. Clone the repo
+git clone https://github.com/<your-username>/duotone-filters.git
+cd duotone-filters
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to start applying filters.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command          | Description                          |
+| ---------------- | ------------------------------------ |
+| `npm run dev`    | Start the development server         |
+| `npm run build`  | Create an optimised production build |
+| `npm run start`  | Serve the production build           |
+| `npm run lint`   | Run Biome checks (lint + format)     |
+| `npm run format` | Auto-format code with Biome          |
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+├── app/                 # Next.js App Router (routes, layout, styles)
+├── components/          # Reusable React components
+│   ├── FilterGallery    # Grid of filter preset swatches
+│   ├── ImageDropzone    # Drag-and-drop upload area
+│   ├── ImageEditor      # Main editor orchestrator
+│   └── IntensitySlider  # Filter strength control
+├── lib/                 # Utility functions
+│   ├── canvas.ts        # Canvas-based duotone processing & download
+│   └── filters.ts       # Pre-designed filter presets
+├── types/               # TypeScript type definitions
+├── public/              # Static assets
+├── biome.json           # Biome linter/formatter config
+├── tailwind.config.ts   # Tailwind CSS config
+└── tsconfig.json        # TypeScript config
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **[Next.js 16](https://nextjs.org/)** — React framework with App Router & Turbopack
+- **[TypeScript](https://www.typescriptlang.org/)** — Type-safe JavaScript
+- **[Tailwind CSS 4](https://tailwindcss.com/)** — Utility-first CSS framework
+- **[Biome](https://biomejs.dev/)** — Fast linter & formatter (replaces ESLint + Prettier)
 
-## Deploy on Vercel
+## Contributing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Contributions are welcome! To get started:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feat/amazing-filter`)
+3. Commit your changes (`git commit -m "Add amazing filter"`)
+4. Push to the branch (`git push origin feat/amazing-filter`)
+5. Open a Pull Request
+
+Please make sure `npm run lint` and `npm run build` pass before submitting.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
