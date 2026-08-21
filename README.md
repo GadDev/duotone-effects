@@ -2,10 +2,13 @@
 
 Upload an image and apply stunning duotone filters in real time. Choose from a gallery of presets, adjust intensity, and download the result — all in the browser.
 
-![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![License](https://img.shields.io/badge/License-MIT-green)](https://github.com/GadDev/duotone-effects/blob/main/LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
+[![Last Commit](https://img.shields.io/github/last-commit/GadDev/duotone-effects)](https://github.com/GadDev/duotone-effects/commits/main)
+[![Repo Size](https://img.shields.io/github/repo-size/GadDev/duotone-effects)](https://github.com/GadDev/duotone-effects)
 
 ## Features
 
@@ -26,8 +29,8 @@ Upload an image and apply stunning duotone filters in real time. Choose from a g
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/duotone-filters.git
-cd duotone-filters
+git clone https://github.com/GadDev/duotone-effects.git
+cd duotone-effects
 
 # 2. Install dependencies
 npm install
@@ -36,7 +39,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to start applying filters.
+Open <http://localhost:3000> to start applying filters.
 
 ## Available Scripts
 
@@ -88,4 +91,4 @@ Please make sure `npm run lint` and `npm run build` pass before submitting.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](https://github.com/GadDev/duotone-effects/blob/main/LICENSE).
